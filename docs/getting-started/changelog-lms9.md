@@ -9,6 +9,7 @@
 	- Allow plugins to provide custom fonts to be used when rendering non-latin text on ip3k based players.
 	- Added Catalan translation - thanks @rroset!
 	- Improved Norwegian (Bokmål) translation, add support for Nynorsk - thanks @LarsSimonsen!
+	- Proxy https requests for applet downloads through LMS.
 	- [#1679](https://github.com/LMS-Community/slimserver/pull/1679) \- CLI: the `alarms` query returns `usesdefaultvolume` (1 when an alarm follows the player's default alarm volume), and `alarm add|update` accept `usedefaultvolume:1` to return an alarm to it - so clients can show and reset an alarm's own volume (@michalstrelec)
 	- [#1286](https://github.com/LMS-Community/slimserver/issues/1286) \- Display album cover for AudioAddict stations (inspired by some work by @mcduman)
 	- [#1541](https://github.com/LMS-Community/slimserver/pull/1541) \- Add per-player timezone support: players can now display date and time, and fire alarms, in their own timezone rather than the server's. (@boudekerk)
@@ -82,7 +83,6 @@
 	- [#1722](https://github.com/LMS-Community/slimserver/pull/1722) \- Fix for smart crossfade not working across albums (@oreillymj)
 	- [#1735](https://github.com/LMS-Community/slimserver/pull/1735) \- don't unescape a remote URL because of an escaped URL in its query
 	- [#1736](https://github.com/LMS-Community/slimserver/pull/1736) \- Podcasts: don't split an episode title containing " - " into artist and title (@arakeis)
-	- [Fix TLS 1.3 delays](https://forums.lyrion.org/forum/developer-forums/developers/1843047) (thanks for the investigation, @crystalgipsy)
 
 - Other:
 
@@ -110,6 +110,7 @@
 	- [#1680](https://github.com/LMS-Community/slimserver/pull/1680) \- Don't crash the info menus on an id that doesn't exist (@jonstahl).
 	- [#1692](https://github.com/LMS-Community/slimserver/issues/1692) \- Incorrect YEAR values for M4A files when DAY is an array reference.
 	- [Fix error downloading plugin updates from Github due to excessively long headers.](https://forums.lyrion.org/forum/user-forums/logitech-media-server/1839647-error-downloading-plugin-updates)
+	- [Fix TLS 1.3 delays](https://forums.lyrion.org/forum/developer-forums/developers/1843047) (thanks for the investigation, @crystalgipsy)
 
 - Other:
 
