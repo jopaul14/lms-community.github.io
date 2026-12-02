@@ -20,6 +20,7 @@
 	- [#1629](https://github.com/LMS-Community/slimserver/pull/1629) \- MusicIP: add host setting and Dynamic Path Conversion (@jonstahl)
 	- [#1635](https://github.com/LMS-Community/slimserver/pull/1635) \- Return results technical data from transcoding in "status" query (@SamInPgh)
 	- [#1660](https://github.com/LMS-Community/slimserver/pull/1660) \- Expose the LMS host's current UTC offset through the "date" query (@mfs-adam)
+	- [#1741](https://github.com/LMS-Community/slimserver/issues/1741) \- Stream source for static FLAC MPEG-DASH manifests (e.g. TIDAL Hi-Res), for use by service plugins.
 
 - Server Changes:
 
@@ -47,6 +48,7 @@
 	- Improve SSL support for Windows and macOS builds, updating Mozilla::CA to the latest version.
 	- Update Audio::Scan module to version 1.13 (macOS, Linux Perl 5.32 x86\_64) (@ralphy, @arigit, @cheesestraws)
 	- Update Audio::Scan module to version 1.14 (Windows, Linux Perl 5.34/5.36/5.40, macOS arm64) (@ralphy)
+	- Add support for Perl 5.44 on x86\_64 Linux.
 	- RPM packages cleanup to better integrate with system standards (@mavit)
 	- Removed unused Mac/Windows code from the auto-rescan process (@mavit)
 	- [#106](https://github.com/LMS-Community/slimserver-platforms/pull/106) \- Removal of SYSV Init support and better systemd support in the RPM package for Red Hat/SUSE (@JohanSaaw, @mavit)
