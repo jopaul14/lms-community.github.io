@@ -87,8 +87,10 @@
 	- [#1722](https://github.com/LMS-Community/slimserver/pull/1722) \- Fix for smart crossfade not working across albums (@oreillymj)
 	- [#1735](https://github.com/LMS-Community/slimserver/pull/1735) \- don't unescape a remote URL because of an escaped URL in its query
 	- [#1736](https://github.com/LMS-Community/slimserver/pull/1736) \- Podcasts: don't split an episode title containing " - " into artist and title (@arakeis)
+	- [#1738](https://github.com/LMS-Community/slimserver/pull/1738) \- Don't let a next track that failed to resolve block the queue (@oreillymj)
 	- [#1760](https://github.com/LMS-Community/slimserver/issues/1760) \- BMF tries to parse a FLAC file as ASX playlist, flooding the log file
 	- [#1761](https://github.com/LMS-Community/slimserver/pull/1761) \- Keep a saved playlist's #CURTRACK line when editing it (@LarsSimonsen)
+	- [#1764](https://github.com/LMS-Community/slimserver/pull/1764) \- Fix 100% CPU loop in RemoteStream::syswrite on socket errors (@PioteruR)
 
 - Other:
 
