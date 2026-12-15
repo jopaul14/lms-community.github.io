@@ -31,8 +31,9 @@
 	- Allow a plugin to provide custom bitrate/sample size handling by providing a Slim::Player::Song::handleSampleAndBitrate() method.
 	- The plugin manager now shows a warning about the potential security implications of installing third-party plugins on first access.
 	- Try to fix a few memory leaks in various places.
-	- Updated Slovak translation - thanks @majko96!
+	- Updated Chinese translation - thanks @pchun9527!
 	- Updated French translation - thanks @Franck-Berry!
+	- Updated Slovak translation - thanks @majko96!
 	- Updated Swedish translation - thanks @JohanSaaw!
 	- [#1548](https://github.com/LMS-Community/slimserver/pull/1548) \- Updated Czech translation (@mipa87)
 	- [#1549](https://github.com/LMS-Community/slimserver/pull/1549) \- Update CODE2000 font to 1.176 (@mipa87)
@@ -91,6 +92,8 @@
 	- [#1760](https://github.com/LMS-Community/slimserver/issues/1760) \- BMF tries to parse a FLAC file as ASX playlist, flooding the log file
 	- [#1761](https://github.com/LMS-Community/slimserver/pull/1761) \- Keep a saved playlist's #CURTRACK line when editing it (@LarsSimonsen)
 	- [#1764](https://github.com/LMS-Community/slimserver/pull/1764) \- Fix 100% CPU loop in RemoteStream::syswrite on socket errors (@PioteruR)
+	- [#1768](https://github.com/LMS-Community/slimserver/pull/1768) \- Decode file names as UTF-8 when LC\_CTYPE is not set (@pchun9527)
+	- [#1773](https://github.com/LMS-Community/slimserver/pull/1773) \- Lossless preferred library: compare the album title of the lossless track (@LarsSimonsen)
 
 - Other:
 
